@@ -1,0 +1,17 @@
+{
+  "id": "CustEditor",
+  "name": "CustEditor",
+  "main": "main.js",
+  "version": "1.0.0",
+  "description": "Macro-based language editor for Acode",
+  "readme": "readme.md",
+  "icon": "icon.png",
+  "files": ["custom.js"],
+  "minVersionCode": 290,
+  "minVersion": "1.5.0",
+  "license": "MIT",
+  "author": {
+    "name": "Wongan osman",
+    "email" : "wogan121314@gmail.com"
+  }
+}
